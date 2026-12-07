@@ -56,7 +56,7 @@ func cmdReport(args []string) error {
 	summary := fs.String("summary", os.Getenv("GITHUB_STEP_SUMMARY"), "markdown file to append the summary to")
 	link := fs.String("link", "", "URL shown at the end of the summary (the run's artifact or the Egress events)")
 	send := fs.Bool("send", false, "send the destinations to OpenWAF Egress events (GitHub OIDC; the job needs id-token: write)")
-	api := fs.String("api", "https://dash.openwaf.dev", "OpenWAF API base URL for -send")
+	api := fs.String("api", "https://api.openwaf.dev", "OpenWAF API base URL for -send")
 	_ = fs.Parse(args)
 	if *state == "" {
 		return errors.New("-state required")

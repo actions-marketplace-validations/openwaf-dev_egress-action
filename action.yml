@@ -25,7 +25,7 @@ inputs:
     default: "off"
   openwaf-api:
     description: OpenWAF API base URL for send-events.
-    default: https://dash.openwaf.dev
+    default: https://api.openwaf.dev
 outputs:
   proxy:
     description: Proxy URL (http://127.0.0.1:PORT).

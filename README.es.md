@@ -61,7 +61,7 @@ self-hosted con `sudo`, un monorepo con una política por job y el envío de eve
 | `no-proxy` | vacío | Entradas extra de `NO_PROXY`, separadas por comas. |
 | `token` | `github.token` | Lee `api.github.com/meta` para el preset `github-actions`. |
 | `send-events` | `off` | `on`: envía los destinos, bloqueos y detecciones del job a los eventos de OpenWAF Egress de tu organización. Necesita `permissions: id-token: write`. Un fallo nunca hace fallar el job. |
-| `openwaf-api` | `https://dash.openwaf.dev` | API de OpenWAF para `send-events`. |
+| `openwaf-api` | `https://api.openwaf.dev` | API de OpenWAF para `send-events`. |
 
 Salida: `proxy` (`http://127.0.0.1:PUERTO`).
 

@@ -37,7 +37,7 @@ case "$how" in
 esac
 
 send=()
-[ "${EGRESS_SEND_EVENTS:-off}" = on ] && send=(-send -api "${EGRESS_OPENWAF_API:-https://dash.openwaf.dev}")
+[ "${EGRESS_SEND_EVENTS:-off}" = on ] && send=(-send -api "${EGRESS_OPENWAF_API:-https://api.openwaf.dev}")
 "$bin" report -state "$state" -summary "${GITHUB_STEP_SUMMARY:-}" "${send[@]}" || exit 1
 ms=$(( ($(date +%s%N) - t0) / 1000000 ))
 echo "OpenWAF Egress CI: stopped and reported in ${ms} ms (start $(cat "$state/start_ms" 2>/dev/null) ms)"

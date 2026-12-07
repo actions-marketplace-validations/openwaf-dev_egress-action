@@ -60,7 +60,7 @@ More workflows in [`examples/`](examples/): first run in audit, enforce, Docker 
 | `no-proxy` | empty | Extra comma-separated `NO_PROXY` entries. |
 | `token` | `github.token` | Reads `api.github.com/meta` for the `github-actions` preset. |
 | `send-events` | `off` | `on`: send the job's destinations, blocks and detections to your organization's OpenWAF Egress events. Needs `permissions: id-token: write`. A failure never fails the job. |
-| `openwaf-api` | `https://dash.openwaf.dev` | OpenWAF API for `send-events`. |
+| `openwaf-api` | `https://api.openwaf.dev` | OpenWAF API for `send-events`. |
 
 Output: `proxy` (`http://127.0.0.1:PORT`).
 

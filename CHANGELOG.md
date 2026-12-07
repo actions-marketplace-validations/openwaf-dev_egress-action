@@ -5,6 +5,15 @@ versions follow [Semantic Versioning](https://semver.org/). Early-access beta; t
 
 ## [Unreleased]
 
+## [0.3.4] - 2026-12-07
+
+### Changed
+
+- `openwaf-api` defaults to `https://api.openwaf.dev`, OpenWAF's API host for machines (CI runners, SDKs), which the
+  edge serves without the threat-intelligence feeds. The dashboard host `https://dash.openwaf.dev` gets the feeds and
+  could refuse a hosted runner whose cloud address a feed lists; it keeps answering the same API, so a workflow that
+  sets `openwaf-api` to it still works.
+
 ## [0.3.3] - 2026-11-01
 
 ### Added
@@ -120,7 +129,8 @@ versions follow [Semantic Versioning](https://semver.org/). Early-access beta; t
 - `dist/` holds `gzip -n` binaries checked against `dist/SHA256SUMS` before every run; container connections not
   attributable to the job are listed apart.
 
-[Unreleased]: https://github.com/openwaf-dev/egress-action/compare/v0.3.3...HEAD
+[Unreleased]: https://github.com/openwaf-dev/egress-action/compare/v0.3.4...HEAD
+[0.3.4]: https://github.com/openwaf-dev/egress-action/compare/v0.3.3...v0.3.4
 [0.3.3]: https://github.com/openwaf-dev/egress-action/compare/v0.3.2...v0.3.3
 [0.3.2]: https://github.com/openwaf-dev/egress-action/compare/v0.3.1...v0.3.2
 [0.3.1]: https://github.com/openwaf-dev/egress-action/compare/v0.3.0...v0.3.1
