@@ -6,7 +6,7 @@ const input = (name) => (process.env[`INPUT_${name.replace(/ /g, "_").toUpperCas
 const env = {
   ...process.env,
   EGRESS_SEND_EVENTS: input("send-events") || "off",
-  EGRESS_OPENWAF_API: input("openwaf-api") || "https://dash.openwaf.dev",
+  EGRESS_OPENWAF_API: input("openwaf-api") || "https://api.openwaf.dev",
 };
 const r = spawnSync("bash", [path.join(__dirname, "scripts", "stop.sh")], { env, stdio: "inherit" });
 if (r.status !== 0) {
